@@ -1,0 +1,25 @@
+{
+  "name": "sistema-organizador-de-tarefas",
+  "version": "1.0.0",
+  "description": "projeto pessoal do 4bim",
+  "main": "index.js",
+  "scripts": {
+  "start": "node index.js",
+  "dev": "node --watch index.js"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rebekasous15/sistema-organizador-de-tarefas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/rebekasous15/sistema-organizador-de-tarefas/issues"
+  },
+  "homepage": "https://github.com/rebekasous15/sistema-organizador-de-tarefas#readme",
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  }
+}
